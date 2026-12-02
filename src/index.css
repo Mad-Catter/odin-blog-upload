@@ -10,6 +10,7 @@
 	--sea-blue: hsl(205, 87%, 64%);
 
 	--border-green: hsl(128, 59%, 49%);
+	--header-border-blue: hsl(170, 84%, 35%);
 }
 * {
 	box-sizing: border-box;

@@ -5,7 +5,7 @@ function Viewer({ currentPost, isEditing }) {
 	const lastInternalUpdate = new Date(currentPost.lastInternalUpdate);
 	const publishedDate = new Date(currentPost.publishedDate);
 	const uploadDate = new Date(currentPost.uploadDate);
-	const lastPublicUpdate = new Date(currentPost.uploadDate);
+	const lastPublicUpdate = new Date(currentPost.lastPublicUpdate);
 	return (
 		<div className={style.viewer}>
 			{(currentPost.id || currentPost.draftId) && (
