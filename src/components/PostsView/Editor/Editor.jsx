@@ -55,7 +55,6 @@ function Editor({ currentPost, setCurrentPost, isEditing, error, setError }) {
 				err.details = body;
 				throw err;
 			}
-			// const json = await response.json();
 			if (currentPost.draftId) {
 				deleteDraft();
 			}
