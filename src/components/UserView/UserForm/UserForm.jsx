@@ -1,10 +1,9 @@
 import { useRef } from 'react';
 import DeleteButton from '../../DeleteButton/DeleteButton';
 import style from '../Userview.module.css';
-function UserForm({ currentUser, setCurrentUser, statusMessage, setStatusMessage }) {
+function UserForm({ currentUser, setCurrentUser, setStatusMessage }) {
 	const adminRef = useRef(null);
 	async function deleteUser() {
-		// Patch is for updating posts, if there is no current post we want to post a new post instead
 		const url = import.meta.env.VITE_API + `/users/${currentUser.id}`;
 		const token = localStorage.getItem('authToken');
 		try {

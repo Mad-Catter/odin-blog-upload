@@ -55,9 +55,3 @@
 	text-decoration: underline;
 	color: var(--ash-gray);
 }
-
-/* @media (width < 1200px) {
-	.postOptions form > .publishedOptions {
-		font-size: 1.15rem;
-	}
-} */

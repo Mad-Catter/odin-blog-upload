@@ -14,7 +14,7 @@ function Sidebar({ posts, setCurrentPost, setIsEditing, setError }) {
 	draftPosts = JSON.parse(draftPosts) || {};
 	draftPosts = Object.values(draftPosts);
 	const unfilteredPosts = viewingDrafts ? draftPosts : posts;
-	// This is setup for each result to return false before finally returning true so that I can add more queries later
+	// This is setup for each result to return false before finally returning true so that I can add more queries later if needed
 	const sidebarPosts = unfilteredPosts.filter((post) => {
 		if (filterPublish === 'no' && post.published) return false;
 		if (filterPublish === 'yes' && !post.published) return false;
@@ -62,7 +62,6 @@ function Sidebar({ posts, setCurrentPost, setIsEditing, setError }) {
 			</div>
 			<div className={style.list}>
 				<ul>
-					{/* I should sort drafts based on the last update */}
 					{sidebarPosts.map((post) => (
 						<li key={post.draftId || post.id}>
 							<button

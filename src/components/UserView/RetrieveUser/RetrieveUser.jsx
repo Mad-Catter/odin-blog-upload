@@ -5,7 +5,6 @@ function RetrieveUser({ setCurrentUser, statusMessage, setStatusMessage }) {
 	const [getId, setGetId] = useState('');
 
 	async function getUser(type) {
-		// Patch is for updating posts, if there is no current post we want to post a new post instead
 		const url = import.meta.env.VITE_API + `/users/${type === 'username' ? getUsername : getId}/${type}`;
 		const token = localStorage.getItem('authToken');
 		try {
